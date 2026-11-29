@@ -1,0 +1,147 @@
+
+/* Shared colors */
+:root {
+  --green: #064e3b;
+  --gold: #e5a900;
+  --cream: #f8f6ef;
+  --white: #ffffff;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+/* Navbar */
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 4%;
+  background: var(--cream);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--green);
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.logo-text span {
+  color: var(--gold);
+}
+
+.logo img {
+  width: 35px;
+  height: 35px;
+  object-fit: cover;
+  border-radius: 100%;
+}
+
+.navbar {
+  display: flex;
+  gap: 25px;
+}
+
+.navbar a {
+  color: var(--green);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  color: var(--gold);
+}
+
+/* Mobile menu toggle */
+#menu-toggle,
+.menu-icon {
+  display: none;
+}
+
+/* Footer */
+.site-footer {
+  background: var(--green);
+  color: var(--white);
+  padding: 40px 7% 15px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.footer-brand,
+.footer-links,
+.footer-contact {
+  flex: 1;
+  min-width: 200px;
+}
+
+.site-footer h2 span {
+  color: var(--gold);
+}
+
+.site-footer h3 {
+  color: var(--gold);
+}
+
+.footer-links a,
+.footer-contact a {
+  display: block;
+  color: var(--white);
+  text-decoration: none;
+  margin: 10px 0;
+}
+
+.site-footer a:hover {
+  color: var(--gold);
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid var(--gold);
+  margin-top: 30px;
+  padding-top: 15px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .site-header {
+    flex-wrap: wrap;
+  }
+
+  .menu-icon {
+    display: block;
+    color: var(--green);
+    font-size: 1.5rem;
+    cursor: pointer;
+  }
+
+  .navbar {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    gap: 15px;
+    padding-top: 20px;
+  }
+
+  #menu-toggle:checked ~ .navbar {
+    display: flex;
+  }
+
+  .footer-container {
+    flex-direction: column;
+  }
+}
