@@ -1,12 +1,15 @@
 
 /* Shared colors */
 :root {
-  --green: #064e3b;
+  --indigo: indigo;
   --gold: #e5a900;
   --cream: #f8f6ef;
   --white: #ffffff;
 }
-
+*{
+  margin: 0;
+  padding: 0;
+}
 body {
   min-height: 100vh;
   display: flex;
@@ -22,14 +25,14 @@ main {
   align-items: center;
   justify-content: space-between;
   padding: 18px 4%;
-  background: var(--cream);
+  background: var(--indigo);
 }
 
 .logo {
   display: flex;
   align-items: center;
   gap: 10px;
-  color: var(--green);
+  color: var(--white);
   font-size: 1.5rem;
   font-weight: bold;
   text-decoration: none;
@@ -52,7 +55,7 @@ main {
 }
 
 .navbar a {
-  color: var(--green);
+  color: var(--white);
   text-decoration: none;
   font-weight: 500;
 }
@@ -70,7 +73,7 @@ main {
 
 /* Footer */
 .site-footer {
-  background: var(--green);
+  background: var(--indigo);
   color: var(--white);
   padding: 40px 7% 15px;
 }
@@ -124,7 +127,7 @@ main {
 
   .menu-icon {
     display: block;
-    color: var(--green);
+    color: var(--indigo);
     font-size: 1.5rem;
     cursor: pointer;
   }
