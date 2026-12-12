@@ -1,7 +1,8 @@
 
 /* Shared colors */
 :root {
-  --indigo: indigo;
+  --darker: #e8e6e9;
+  --darker-text: #2e2d2d;
   --gold: #e5a900;
   --cream: #f8f6ef;
   --white: #ffffff;
@@ -25,14 +26,14 @@ main {
   align-items: center;
   justify-content: space-between;
   padding: 18px 4%;
-  background: var(--indigo);
+  background: var(--darker);
 }
 
 .logo {
   display: flex;
   align-items: center;
   gap: 10px;
-  color: var(--white);
+  color: var(--darker-text);
   font-size: 1.5rem;
   font-weight: bold;
   text-decoration: none;
@@ -55,7 +56,7 @@ main {
 }
 
 .navbar a {
-  color: var(--white);
+  color: var(--darker-text);
   text-decoration: none;
   font-weight: 500;
 }
@@ -73,8 +74,8 @@ main {
 
 /* Footer */
 .site-footer {
-  background: var(--indigo);
-  color: var(--white);
+  background: var(--darker);
+  color: var(--darker-text);
   padding: 40px 7% 15px;
 }
 
@@ -103,7 +104,7 @@ main {
 .footer-links a,
 .footer-contact a {
   display: block;
-  color: var(--white);
+  color: var(--darker-text);
   text-decoration: none;
   margin: 10px 0;
 }
@@ -127,7 +128,7 @@ main {
 
   .menu-icon {
     display: block;
-    color: var(--indigo);
+    color: var(--white);
     font-size: 1.5rem;
     cursor: pointer;
   }
