@@ -1,0 +1,289 @@
+
+/* ==============================
+   ABOUT PAGE
+============================== */
+
+
+/* Page Heading */
+
+.about-heading {
+  padding: 75px 8%;
+  text-align: center;
+  background: var(--green);
+  color: var(--white);
+}
+
+.about-section-label {
+  color: var(--gold);
+  font-size: var(--text-sm);
+  font-weight: bold;
+  letter-spacing: 2.5px;
+  margin-bottom: 15px;
+}
+
+.about-heading h1 {
+  font-size: clamp(2.3rem, 5vw, 3.5rem);
+  margin: 0 0 15px;
+}
+
+.about-heading h1 span {
+  color: var(--gold);
+}
+
+.about-heading-description {
+  max-width: 650px;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: var(--text-lg);
+  line-height: 1.8;
+}
+
+
+/* About Project */
+
+.about-project {
+  padding: 90px 8%;
+  background: var(--cream);
+}
+
+.about-project-content {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.about-project-content h2 {
+  color: var(--green);
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  line-height: 1.3;
+  margin: 0 0 25px;
+}
+
+.about-project-description {
+  color: var(--gray);
+  line-height: 1.9;
+  margin-bottom: 18px;
+}
+
+
+/* Mission and Vision */
+
+.about-purpose {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  padding: 70px 8%;
+  background: var(--white);
+}
+
+.about-purpose-card {
+  padding: 40px;
+  background: var(--cream);
+  border-left: 4px solid var(--gold);
+}
+
+.about-purpose-number {
+  color: var(--gold);
+  font-size: var(--text-2xl);
+  font-weight: bold;
+}
+
+.about-purpose-card h2 {
+  color: var(--green);
+  margin: 15px 0;
+  font-size: var(--text-2xl);
+}
+
+.about-purpose-card p {
+  color: var(--gray);
+  line-height: 1.9;
+  margin: 0;
+}
+
+
+/* Shared Section Heading */
+
+.about-section-heading {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 45px;
+}
+
+.about-section-heading h2 {
+  color: var(--green);
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  margin: 0 0 12px;
+}
+
+.about-section-description {
+  color: var(--gray);
+  line-height: 1.8;
+  margin: 0;
+}
+
+
+/* What You Can Discover */
+
+.about-explore {
+  padding: 85px 8%;
+  background: var(--cream);
+}
+
+.about-explore-list {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.about-explore-item {
+  display: flex;
+  gap: 25px;
+  align-items: flex-start;
+  padding: 25px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.about-explore-number {
+  color: var(--gold);
+  font-size: var(--text-xl);
+  font-weight: bold;
+  min-width: 35px;
+}
+
+.about-explore-content h3 {
+  color: var(--green);
+  font-size: var(--text-xl);
+  margin: 0 0 8px;
+}
+
+.about-explore-content p {
+  color: var(--gray);
+  line-height: 1.8;
+  margin: 0;
+}
+
+
+/* Our Team */
+
+.about-team {
+  padding: 85px 8%;
+  background: var(--white);
+}
+
+.about-team-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.about-team-member {
+  padding: 30px 20px;
+  background: var(--cream);
+  border-bottom: 3px solid var(--gold);
+  text-align: center;
+  transition: var(--transition);
+}
+
+.about-team-member:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow);
+}
+
+.about-team-number {
+  display: block;
+  color: var(--gold);
+  font-size: var(--text-2xl);
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.about-team-member h3 {
+  color: var(--green);
+  font-size: var(--text-lg);
+  margin: 0 0 8px;
+}
+
+.about-team-role {
+  color: var(--green-light);
+  font-size: var(--text-sm);
+  font-weight: bold;
+  margin: 0 0 10px;
+}
+
+.about-team-responsibility {
+  color: var(--gray);
+  font-size: var(--text-sm);
+  line-height: 1.6;
+  margin: 0;
+}
+
+
+/* Technologies */
+
+.about-technologies {
+  padding: 75px 8%;
+  background: var(--cream);
+}
+
+.about-tech-list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.about-tech-list span {
+  padding: 13px 28px;
+  background: var(--white);
+  color: var(--green);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  font-weight: bold;
+}
+
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 900px) {
+
+  .about-team-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+
+@media (max-width: 600px) {
+
+  .about-heading {
+    padding: 60px 6%;
+  }
+
+  .about-project,
+  .about-purpose,
+  .about-explore,
+  .about-team,
+  .about-technologies {
+    padding: 60px 6%;
+  }
+
+  .about-purpose {
+    grid-template-columns: 1fr;
+  }
+
+  .about-purpose-card {
+    padding: 30px 25px;
+  }
+
+  .about-team-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-explore-item {
+    gap: 15px;
+  }
+
+}
