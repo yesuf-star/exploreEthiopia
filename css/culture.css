@@ -1,0 +1,97 @@
+.culture-main {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3.5rem;
+}
+
+.culture-hero {
+  text-align: center;
+  padding: 2.25rem 1.5rem;
+  margin-bottom: 2rem;
+  border-radius: 16px;
+  background: linear-gradient(135deg, rgba(180, 83, 9, 0.12), rgba(21, 128, 61, 0.12));
+  border: 1px solid rgba(180, 83, 9, 0.2);
+}
+
+.culture-hero h1 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  line-height: 1.2;
+}
+
+.culture-hero p {
+  margin: 0 auto;
+  max-width: 680px;
+  line-height: 1.6;
+}
+
+.culture-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.culture-card {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.culture-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.12);
+}
+
+.culture-img-box {
+  width: 100%;
+  height: 210px;
+  overflow: hidden;
+  background-color: #f3f4f6;
+}
+
+.culture-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.culture-card-body {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.culture-card-body h2 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #1f2937;
+}
+
+.culture-card-body p {
+  margin: 0;
+  font-size: 0.96rem;
+  line-height: 1.55;
+  color: #4b5563;
+}
+
+.navbar a.active {
+  background-color: #b45309;
+  color: #ffffff;
+  border-radius: 6px;
+}
+
+@media (max-width: 600px) {
+  .culture-main {
+    padding: 1.25rem 1rem 2.5rem;
+  }
+
+  .culture-img-box {
+    height: 180px;
+  }
+}
