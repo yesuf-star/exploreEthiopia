@@ -1,16 +1,11 @@
-
-/* ==============================
-   ABOUT PAGE
-============================== */
-
-
 /* Page Heading */
 
 .about-heading {
   padding: 75px 8%;
   text-align: center;
-  background: var(--green);
+  background: var( --darker-text);
   color: var(--white);
+  /* margin-bottom: 5rem; */
 }
 
 .about-section-label {
@@ -33,7 +28,7 @@
 .about-heading-description {
   max-width: 650px;
   margin: 0 auto;
-  color: rgba(255, 255, 255, 0.85);
+  color:var(--white);
   font-size: var(--text-lg);
   line-height: 1.8;
 }
