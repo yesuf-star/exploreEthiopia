@@ -1,1 +1,261 @@
+/*
+   HOME PAGE
+*/
 
+/* Hero Section */
+
+.home-hero {
+  position: relative;
+  min-height: 620px;
+  height: 85vh;
+  display: flex;
+  align-items: center;
+  padding: 60px 8%;
+  color: var(--white);
+  background-image: url("../images/hero/hero-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+.home-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.78) 0%,
+    rgba(0, 0, 0, 0.48) 55%,
+    rgba(0, 0, 0, 0.15) 100%
+  );
+}
+
+.home-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 680px;
+}
+
+.home-hero-label,
+.home-section-label {
+  color: var(--gold);
+  font-size: var(--text-sm);
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.home-hero-title {
+  font-size: clamp(2.8rem, 6vw, 5rem);
+  line-height: 1.12;
+  margin: 0 0 25px;
+  font-weight: 800;
+}
+
+.home-hero-title span {
+  color: var(--gold);
+}
+
+.home-hero-description {
+  max-width: 560px;
+  font-size: var(--text-lg);
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 35px;
+}
+
+.home-hero-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+  padding: 14px 25px;
+  background: var(--gold);
+  color: var(--dark);
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: var(--radius-sm);
+  transition: var(--transition);
+}
+
+.home-hero-button:hover {
+  background: var(--white);
+  transform: translateY(-3px);
+}
+
+.home-hero-bottom {
+  position: absolute;
+  z-index: 1;
+  bottom: 30px;
+  left: 8%;
+  right: 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--white);
+  font-size: var(--text-xs);
+  letter-spacing: 2px;
+}
+
+.home-hero-location {
+  color: var(--gold);
+  font-weight: bold;
+}
+
+
+/* Introduction Section */
+
+.home-intro {
+  padding: 100px 8%;
+  background: var(--cream);
+  text-align: center;
+}
+
+.home-intro-content {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.home-intro-title {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1.25;
+  color: var(--green);
+  margin: 0 0 25px;
+}
+
+.home-intro-title span {
+  display: block;
+  color: var(--gold);
+}
+
+.home-intro-description {
+  max-width: 750px;
+  margin: 0 auto;
+  color: var(--gray);
+  font-size: var(--text-lg);
+  line-height: 1.9;
+}
+
+
+/* Highlights Section */
+
+.home-highlights {
+  padding: 80px 8%;
+  background: var(--white);
+}
+
+.home-highlights-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.home-highlights-heading h2 {
+  color: var(--green);
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  margin: 0;
+}
+
+.home-highlights-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+}
+
+.home-highlight {
+  padding: 30px 25px;
+  border-top: 3px solid var(--gold);
+  background: var(--cream);
+  transition: var(--transition);
+}
+
+.home-highlight:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow);
+}
+
+.home-highlight-number {
+  color: var(--gold);
+  font-size: var(--text-2xl);
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.home-highlight h3 {
+  color: var(--green);
+  font-size: var(--text-xl);
+  margin: 0 0 15px;
+}
+
+.home-highlight p {
+  color: var(--gray);
+  line-height: 1.8;
+  margin: 0;
+}
+
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 768px) {
+
+  .home-hero {
+    min-height: 600px;
+    height: 75vh;
+    padding: 50px 6%;
+  }
+
+  .home-hero-title {
+    font-size: clamp(2.5rem, 9vw, 3.5rem);
+  }
+
+  .home-hero-description {
+    font-size: var(--text-base);
+  }
+
+  .home-hero-bottom {
+    left: 6%;
+    right: 6%;
+    font-size: 0.65rem;
+  }
+
+  .home-intro {
+    padding: 75px 6%;
+  }
+
+  .home-highlights {
+    padding: 65px 6%;
+  }
+
+  .home-highlights-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .home-hero {
+    min-height: 550px;
+  }
+
+  .home-hero-title {
+    font-size: 2.5rem;
+  }
+
+  .home-hero-label,
+  .home-section-label {
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+  }
+
+  .home-hero-bottom {
+    letter-spacing: 1px;
+  }
+
+  .home-intro-description {
+    font-size: var(--text-base);
+  }
+
+}
