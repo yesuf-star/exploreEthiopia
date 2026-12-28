@@ -3,8 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Explore Ethiopia</title>
+    <title>History | Explore Ethiopia</title>
     <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/history.css" />
   </head>
   <body>
     <header class="site-header">
@@ -17,17 +18,138 @@
       <label for="menu-toggle" class="menu-icon">☰</label>
 
       <nav class="navbar">
-        <a href="index.html" class="active">Home</a>
+        <a href="index.html">Home</a>
         <a href="places.html">Places</a>
-        <a href="history.html">History</a>
+        <a href="history.html" class="active" aria-current="page">History</a>
         <a href="culture.html">Culture</a>
         <a href="about.html">About</a>
       </nav>
     </header>
 
-    <main>
+    <main class="history-page">
+      <section class="history-intro" aria-labelledby="history-title">
+        <p class="history-eyebrow">Our story</p>
+        <h1 id="history-title">The History of Ethiopia</h1>
+        <p>
+          Explore the kingdoms, traditions, and defining moments that have
+          shaped Ethiopia across generations.
+        </p>
+      </section>
 
-        
+      <section class="history-gallery" aria-labelledby="gallery-title">
+        <h2 id="gallery-title">History in pictures</h2>
+        <div class="history-gallery-grid">
+          <figure class="history-card">
+            <img
+              src="images/axum-stele.jpg"
+              alt="The ancient stone stele known as the Rome Stele in Aksum"
+              width="800"
+              height="1067"
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption>
+              <h3>The Kingdom of Aksum</h3>
+              <p>
+                Aksumite stelae are enduring monuments to one of the great
+                kingdoms of the ancient world.
+              </p>
+              <small class="image-credit">
+                <a href="https://commons.wikimedia.org/wiki/File:Rome_Stele.jpg">
+                  Photo: Ondřej Žváček / Wikimedia Commons
+                </a>
+                · <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>
+              </small>
+            </figcaption>
+          </figure>
+
+          <figure class="history-card">
+            <img
+              src="images/lalibela-church.jpg"
+              alt="The rock-hewn Church of Saint George in Lalibela"
+              width="800"
+              height="693"
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption>
+              <h3>Lalibela’s rock-hewn churches</h3>
+              <p>
+                Carved from rock in the 12th and 13th centuries, these churches
+                remain places of worship and pilgrimage.
+              </p>
+              <small class="image-credit">
+                <a href="https://commons.wikimedia.org/wiki/File:Lalibela,_san_giorgio,_esterno_24.jpg">
+                  Photo: Sailko / Wikimedia Commons
+                </a>
+                · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>
+              </small>
+            </figcaption>
+          </figure>
+
+          <figure class="history-card">
+            <img
+              src="images/adwa-illustration.jpg"
+              alt="1896 illustration depicting the Battle of Adwa"
+              width="800"
+              height="561"
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption>
+              <h3>The Battle of Adwa</h3>
+              <p>
+                Ethiopia’s victory in 1896 became a landmark in the country’s
+                history and in the history of Africa.
+              </p>
+              <small class="image-credit">
+                <a href="https://commons.wikimedia.org/wiki/File:Adoua_1.jpg">
+                  Illustration: The Graphic / Wikimedia Commons
+                </a>
+                · Public domain
+              </small>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- <section class="history-timeline" aria-labelledby="timeline-title">
+        <h2 id="timeline-title">A brief timeline</h2>
+        <ol>
+          <li>
+            <p class="timeline-period">1st–7th century CE</p>
+            <h3>The Kingdom of Aksum</h3>
+            <p>
+              Aksum became an influential kingdom known for trade, monumental
+              stone stelae, and early adoption of Christianity.
+            </p>
+          </li>
+          <li>
+            <p class="timeline-period">12th–13th century</p>
+            <h3>Lalibela’s rock-hewn churches</h3>
+            <p>
+              The churches of Lalibela were carved from rock and remain
+              important places of worship and pilgrimage.
+            </p>
+          </li>
+          <li>
+            <p class="timeline-period">1896</p>
+            <h3>The Battle of Adwa</h3>
+            <p>
+              Ethiopian forces defeated an invading Italian army at Adwa, a
+              landmark in Ethiopia’s history and in the history of Africa.
+            </p>
+          </li>
+          <li>
+            <p class="timeline-period">Today</p>
+            <h3>A living heritage</h3>
+            <p>
+              Ethiopia’s history continues through the many communities,
+              languages, and traditions that make up the country.
+            </p>
+          </li>
+        </ol>
+      </section> -->
     </main>
 
     <footer class="site-footer">
